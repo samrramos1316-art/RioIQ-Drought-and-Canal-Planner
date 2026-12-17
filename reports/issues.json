@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T22:31:20+00:00",
-  "drought_week": "2026-12-08",
+  "generated_at": "2026-12-17T19:33:12+00:00",
+  "drought_week": "2026-12-15",
   "counts": {
     "Critical": 0,
     "Important": 0,
@@ -11,13 +11,12 @@
   "issues": [
     {
       "severity": "Context",
-      "title": "No real rain forecast this week for 3 of 6 Warning counties",
-      "detail": "Under 0.1 inch in the next 7 days at the county center: Saguache, Colorado, Dimmit, Texas, Webb, Texas. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
+      "title": "No real rain forecast this week for 2 of 6 Warning counties",
+      "detail": "Under 0.1 inch in the next 7 days at the county center: Saguache, Colorado, Dimmit, Texas. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
       "who": "Everyone planning water for the next week",
       "where": [
         "08109",
-        "48127",
-        "48479"
+        "48127"
       ],
       "states": [
         "Colorado",
@@ -25,7 +24,7 @@
       ],
       "district": "",
       "source": "National Weather Service, gridded 7-day forecast",
-      "as_of": "2026-12-16T22:00",
+      "as_of": "2026-12-17T19:18",
       "rule": 9
     },
     {
@@ -41,7 +40,7 @@
       ],
       "district": "",
       "source": "USGS Water Data, provisional readings",
-      "as_of": "2026-12-16T22:15",
+      "as_of": "2026-12-17T19:15",
       "rule": 10
     }
   ]
