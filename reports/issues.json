@@ -1,86 +1,20 @@
 {
-  "generated_at": "2026-12-24T20:31:16+00:00",
+  "generated_at": "2026-12-25T20:25:13+00:00",
   "drought_week": "2026-12-22",
   "counts": {
-    "Critical": 3,
-    "Important": 1,
+    "Critical": 0,
+    "Important": 0,
     "Context": 2
   },
   "not_reached": [],
   "note": "Each issue comes from a fixed rule over public data (the rules are listed at the top of src/farmdrought/issues.py). Cut-offs for reservoirs and rain are our own choices. Sealing issues assume unlined canals. An issue is a prompt to check, not a finding.",
   "issues": [
     {
-      "severity": "Critical",
-      "title": "Freeze Warning: Zapata, Texas",
-      "detail": "Freeze Warning issued December 24 at 1:01PM CST until December 25 at 8:00AM CST by NWS Brownsville TX Weather service severity: Severe.",
-      "who": "County officials and anyone working outdoors",
-      "where": [
-        "48505"
-      ],
-      "states": [
-        "Texas"
-      ],
-      "district": "",
-      "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-24T13:01",
-      "rule": 3
-    },
-    {
-      "severity": "Critical",
-      "title": "Freeze Watch: Webb, Texas",
-      "detail": "Freeze Watch issued December 24 at 1:05PM CST until December 25 at 9:00AM CST by NWS Corpus Christi TX Weather service severity: Severe.",
-      "who": "County officials and anyone working outdoors",
-      "where": [
-        "48479"
-      ],
-      "states": [
-        "Texas"
-      ],
-      "district": "",
-      "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-24T13:05",
-      "rule": 3
-    },
-    {
-      "severity": "Critical",
-      "title": "Freeze Watch: Zapata, Texas",
-      "detail": "The Freeze Watch has been replaced. Please see the latest information from NWS Brownsville TX on this developing situation. Weather service severity: Severe.",
-      "who": "County officials and anyone working outdoors",
-      "where": [
-        "48505"
-      ],
-      "states": [
-        "Texas"
-      ],
-      "district": "",
-      "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-24T13:01",
-      "rule": 3
-    },
-    {
-      "severity": "Important",
-      "title": "Rip Current Statement: Willacy, Texas, Cameron, Texas",
-      "detail": "The Rip Current Statement has been cancelled. Weather service severity: Minor.",
-      "who": "County officials and anyone working outdoors",
-      "where": [
-        "48489",
-        "48061"
-      ],
-      "states": [
-        "Texas"
-      ],
-      "district": "",
-      "source": "National Weather Service, active alerts",
-      "as_of": "2026-12-24T14:22",
-      "rule": 8
-    },
-    {
       "severity": "Context",
-      "title": "No real rain forecast this week for 7 of 7 Warning counties",
-      "detail": "Under 0.1 inch in the next 7 days at the county center: Alamosa, Colorado, Costilla, Colorado, Saguache, Colorado, Taos, New Mexico, Dimmit, Texas, Webb, Texas, Zapata, Texas. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
+      "title": "No real rain forecast this week for 6 of 6 Warning counties",
+      "detail": "Under 0.1 inch in the next 7 days at the county center: Costilla, Colorado, Saguache, Colorado, Taos, New Mexico, Dimmit, Texas, Webb, Texas, Zapata, Texas. A week's forecast says nothing about the season. It only means no relief is on the way right now.",
       "who": "Everyone planning water for the next week",
       "where": [
-        "08003",
         "08023",
         "08109",
         "35055",
@@ -95,7 +29,7 @@
       ],
       "district": "",
       "source": "National Weather Service, gridded 7-day forecast",
-      "as_of": "2026-12-24T20:21",
+      "as_of": "2026-12-25T20:18",
       "rule": 9
     },
     {
@@ -111,7 +45,7 @@
       ],
       "district": "",
       "source": "USGS Water Data, provisional readings",
-      "as_of": "2026-12-24T20:15",
+      "as_of": "2026-12-25T20:00",
       "rule": 10
     }
   ]
